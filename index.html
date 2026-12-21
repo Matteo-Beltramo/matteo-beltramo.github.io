@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- =====================================================================
+     PAGINA PRINCIPALE DI matteo-beltramo.github.io
+     Serve soprattutto a Google: il nome del sito che compare sopra i
+     risultati di ricerca viene letto da QUESTA pagina (la radice del
+     dominio), non da /OpenCityMap/. Per i visitatori è una porta
+     d'ingresso verso Open City Map.
+     Per riusarla per un altro sito: cambia nome, testi e link qui sotto.
+     ===================================================================== -->
+
+<title>Open City Map · Mappe e analisi urbane di Torino</title>
+
+<!-- QUI SOTTO incolla la riga di verifica di Search Console per la NUOVA proprietà
+     https://matteo-beltramo.github.io/  (è diversa da quella di /OpenCityMap/) -->
+
+
+<meta name="description" content="Open City Map: mappe e analisi spaziali su casa e servizi urbani di Torino, realizzate con open data.">
+<link rel="canonical" href="https://matteo-beltramo.github.io/">
+
+<!-- NOME DEL SITO PER GOOGLE (dati strutturati "WebSite").
+     "name" è il nome che vuoi vedere sopra i risultati; "alternateName" una variante accettata;
+     "url" deve essere esattamente la radice del dominio, con la barra finale. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Open City Map",
+  "alternateName": "OpenCityMap",
+  "url": "https://matteo-beltramo.github.io/"
+}
+</script>
+
+<!-- ANTEPRIMA DEL LINK (WhatsApp, LinkedIn, Telegram…): riusa l'immagine della home -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open City Map">
+<meta property="og:title" content="Open City Map · Mappe e analisi urbane di Torino">
+<meta property="og:description" content="Mappe e analisi spaziali su casa e servizi urbani, realizzate con open data.">
+<meta property="og:url" content="https://matteo-beltramo.github.io/">
+<meta property="og:image" content="https://matteo-beltramo.github.io/OpenCityMap/img/anteprima-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Caratteri: gli stessi del sito -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Public+Sans:wght@400;500;650&display=swap">
+
+<style>
+  /* Colori del sito, con versione scura automatica se il telefono è in modalità scura */
+  :root {
+    --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+    --bg: #eef1f3; --ink: #142033; --muted: #586375; --line: rgba(20, 32, 51, 0.14);
+    --accent: #0b6b7c; --accent-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #10171f; --ink: #e8ecf1; --muted: #a3adba; --line: rgba(232, 236, 241, 0.16);
+            --accent: #5fc4d6; --accent-ink: #0d1a20; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; justify-content: center;
+         padding: 48px 24px; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5; }
+  main { width: 100%; max-width: 640px; margin: 0 auto; }
+  h1 { margin: 0; font-family: var(--display); font-weight: 600; font-size: clamp(3rem, 12vw, 5rem); line-height: .95; }
+  .lead { margin: 16px 0 28px; font-size: 1.2rem; color: var(--muted); }
+  .btn { display: inline-block; padding: 14px 22px; border-radius: 10px; background: var(--accent); color: var(--accent-ink);
+         font-weight: 650; text-decoration: none; }
+  .btn:hover { filter: brightness(1.08); }
+  /* elenco dei progetti: un link per riga */
+  ul { list-style: none; margin: 40px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  li { border-bottom: 1px solid var(--line); }
+  li a { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; color: var(--ink); text-decoration: none; font-weight: 500; }
+  li a span { color: var(--muted); font-weight: 400; }
+  li a:hover { color: var(--accent); }
+  footer { max-width: 640px; width: 100%; margin: 40px auto 0; font-size: .9rem; color: var(--muted); }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Open City Map</h1>
+  <p class="lead">Mappe e analisi spaziali su casa e servizi urbani di Torino, realizzate con open data.</p>
+  <a class="btn" href="/OpenCityMap/">Entra in Open City Map →</a>
+
+  <!-- Link diretti ai progetti: aiutano anche Google a trovarli -->
+  <ul>
+    <li><a href="/OpenCityMap/progetti/affordable-housing/">L'affitto giusto <span>accordi territoriali</span></a></li>
+    <li><a href="/OpenCityMap/progetti/gtt-live/">GTT in tempo reale <span>bus e tram</span></a></li>
+    <li><a href="/OpenCityMap/progetti/servizi/">I servizi in mappa <span>sanità, sport, locali</span></a></li>
+  </ul>
+</main>
+<footer>Un progetto di Matteo Beltramo · <a href="/OpenCityMap/#chi-sono">Chi sono</a></footer>
+
+<!-- Contatore visite GoatCounter: lo stesso del resto del sito (qui conterà la pagina "/") -->
+<script data-goatcounter="https://opencitymap.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
